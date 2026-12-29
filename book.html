@@ -284,7 +284,7 @@
   .field { margin-bottom: 22px; }
   .field label {
     display: block; font-family: 'Inter', sans-serif; font-size: 11px; letter-spacing: 0.1em;
-    text-transform: uppercase; color: var(--paper-faint); margin-bottom: 10px;
+    text-transform: uppercase; color: var(--paper-dim); margin-bottom: 10px;
   }
   .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   @media (max-width: 560px) { .field-row { grid-template-columns: 1fr; } }
@@ -298,23 +298,23 @@
     background-repeat: no-repeat; background-position: right 16px center; padding-right: 36px;
   }
   .field textarea { resize: vertical; min-height: 110px; font-family: 'Inter', sans-serif; line-height: 1.5; }
-  .field input::placeholder, .field textarea::placeholder { color: var(--paper-faint); }
+  .field input::placeholder, .field textarea::placeholder { color: var(--paper-dim); }
   .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--coral); }
-  .field-hint { font-size: 12px; color: var(--paper-faint); margin-top: 6px; }
+  .field-hint { font-size: 12px; color: var(--paper-dim); margin-top: 6px; }
   .book-submit {
     width: 100%; justify-content: center; border: none; cursor: pointer;
     font-family: 'Inter', sans-serif; font-weight: 500; font-size: 15px;
   }
-  .book-note { font-size: 12px; color: var(--paper-faint); text-align: center; margin-top: 16px; }
+  .book-note { font-size: 12px; color: var(--paper-dim); text-align: center; margin-top: 16px; }
   .price-estimate {
     display: none; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
     background: var(--ink-soft); border: 1px solid var(--brass-dim); border-radius: 12px;
     padding: 16px 20px; margin-bottom: 22px; animation: testiIn 0.4s var(--ease-out);
   }
   .price-estimate.show { display: flex; }
-  .price-estimate .pe-label { font-family: 'Inter', sans-serif; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--paper-faint); }
+  .price-estimate .pe-label { font-family: 'Inter', sans-serif; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--paper-dim); }
   .price-estimate .pe-range { font-family: 'Fraunces Display', serif; font-weight: 600; font-size: 20px; color: var(--coral); }
-  .price-estimate .pe-note { font-size: 12px; color: var(--paper-faint); width: 100%; }
+  .price-estimate .pe-note { font-size: 12px; color: var(--paper-dim); width: 100%; }
   .form-status { margin-top: 18px; padding: 14px 18px; border-radius: 10px; font-size: 13px; display: none; }
   .form-status.show { display: block; }
   .form-status.ok { background: rgba(160, 107, 58, 0.15); border: 1px solid var(--brass); color: var(--paper); }
@@ -322,7 +322,7 @@
 
   .book-side { display: flex; flex-direction: column; gap: 16px; position: sticky; top: 100px; }
   .side-card { background: var(--ink-soft); border: 1px solid var(--ink-softer); border-radius: 16px; padding: clamp(24px, 2.6vw, 30px); }
-  .side-card h4 { font-family: 'Fraunces Display', serif; font-weight: 600; font-size: 19px; margin: 0 0 18px; letter-spacing: -0.01em; }
+  .side-card h2 { font-family: 'Fraunces Display', serif; font-weight: 600; font-size: 19px; margin: 0 0 18px; letter-spacing: -0.01em; }
   .next-step { display: grid; grid-template-columns: 26px 1fr; gap: 12px; padding: 12px 0; }
   .next-step .n { font-family: 'Fraunces Display', serif; font-style: italic; font-weight: 500; color: var(--brass); font-size: 16px; }
   .next-step .t { font-size: 14px; color: var(--paper-dim); line-height: 1.5; }
@@ -362,6 +362,7 @@
     <a href="index.html#faq-reveal">FAQ</a>
   </nav>
 
+<main>
 <section class="book-hero" id="hero-reveal">
   <div class="reveal d1">
     <div class="eyebrow"><span class="dot"></span>Book a call</div>
@@ -670,11 +671,11 @@
   .email-btn:hover { background: var(--coral); border-color: var(--coral); color: var(--ink); }
 
   .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 40px; margin-top: 100px; padding-top: 32px; border-top: 1px solid var(--ink-softer); }
-  .footer-grid .brand-blurb { font-size: 13px; color: var(--paper-faint); max-width: 32ch; line-height: 1.5; margin-top: 12px; }
-  .footer-grid .col-label { font-family: 'Inter', sans-serif; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--paper-faint); margin-bottom: 14px; }
+  .footer-grid .brand-blurb { font-size: 13px; color: var(--paper-dim); max-width: 32ch; line-height: 1.5; margin-top: 12px; }
+  .footer-grid .col-label { font-family: 'Inter', sans-serif; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--paper-dim); margin-bottom: 14px; }
   .footer-grid a, .footer-grid .line { display: block; font-size: 14px; padding: 5px 0; color: var(--paper-dim); text-decoration: none; }
   .footer-grid a:hover { color: var(--coral); }
-  .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--ink-softer); font-size: 12px; color: var(--paper-faint); }
+  .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--ink-softer); font-size: 12px; color: var(--paper-dim); }
 
   @media (max-width: 900px) {
     .services-grid, .pricing-grid { grid-template-columns: 1fr; }
@@ -786,7 +787,7 @@
 
   <div class="book-side">
     <div class="side-card">
-      <h4>What happens next</h4>
+      <h2>What happens next</h2>
       <div class="next-step">
         <div class="n">01</div>
         <div class="t"><strong>We read it.</strong> A founder reads every message, usually within a few hours.</div>
@@ -801,7 +802,7 @@
       </div>
     </div>
     <div class="side-card">
-      <h4>Prefer email?</h4>
+      <h2>Prefer email?</h2>
       <div class="email-line">
         <svg width="16" height="16" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h10M8 3l4 4-4 4"/></svg>
         <a href="mailto:support@pixxelnesst.com">support&#64;pixxelnesst.com</a>
@@ -833,6 +834,7 @@
     <span>Made slowly, on purpose.</span>
   </div>
 </section>
+</main>
 <script>
   (function () {
     var io = new IntersectionObserver(function (entries) {
