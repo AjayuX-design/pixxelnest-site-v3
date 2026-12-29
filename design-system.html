@@ -56,7 +56,7 @@
     border-right: 1px solid var(--ink-softer); padding: 32px 20px;
   }
   .ds-nav .mark { font-family: 'Fraunces Display', serif; font-weight: 600; font-size: 19px; margin-bottom: 4px; }
-  .ds-nav .sub { font-size: 11px; color: var(--paper-faint); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 32px; }
+  .ds-nav .sub { font-size: 11px; color: var(--paper-dim); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 32px; }
   .ds-nav a {
     display: block; font-size: 13px; color: var(--paper-dim); text-decoration: none;
     padding: 7px 10px; border-radius: 8px; transition: background 0.2s var(--ease-out), color 0.2s var(--ease-out);
@@ -88,10 +88,10 @@
   .swatch .fill { height: 80px; }
   .swatch .meta { padding: 12px 14px; background: var(--ink-soft); }
   .swatch .name { font-size: 13px; font-weight: 600; margin-bottom: 2px; }
-  .swatch .hex { font-size: 11px; color: var(--paper-faint); font-family: 'SF Mono', monospace; }
+  .swatch .hex { font-size: 11px; color: var(--paper-dim); font-family: 'SF Mono', monospace; }
 
   .type-specimen { border-bottom: 1px solid var(--ink-softer); padding: 24px 0; }
-  .type-specimen .label { font-size: 11px; color: var(--paper-faint); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 10px; }
+  .type-specimen .label { font-size: 11px; color: var(--paper-dim); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 10px; }
   .type-specimen .sample-serif { font-family: 'Fraunces Display', serif; font-weight: 600; }
   .type-specimen .sample-serif-italic { font-family: 'Fraunces Display', serif; font-weight: 500; font-style: italic; }
   .type-specimen .sample-sans { font-family: 'Inter', sans-serif; }
@@ -100,7 +100,7 @@
   .space-row:first-child { border-top: none; }
   .space-row .bar { height: 10px; background: var(--coral); border-radius: 3px; }
   .space-row .val { font-family: 'SF Mono', monospace; font-size: 12px; color: var(--paper); width: 70px; flex-shrink: 0; }
-  .space-row .use { font-size: 13px; color: var(--paper-faint); }
+  .space-row .use { font-size: 13px; color: var(--paper-dim); }
   .space-group { margin-bottom: 28px; }
   .space-group .grp-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--brass); margin-bottom: 4px; }
 
@@ -116,7 +116,7 @@
   .mini-card p { font-size: 13px; margin: 0; }
 
   table.spec { width: 100%; border-collapse: collapse; font-size: 13px; margin: 16px 0; }
-  table.spec th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--paper-faint); padding: 8px 12px; border-bottom: 1px solid var(--ink-softer); }
+  table.spec th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--paper-dim); padding: 8px 12px; border-bottom: 1px solid var(--ink-softer); }
   table.spec td { padding: 10px 12px; border-bottom: 1px solid var(--ink-softer); color: var(--paper-dim); }
   table.spec tr:last-child td { border-bottom: none; }
   table.spec td.strong { color: var(--paper); font-weight: 600; }
@@ -127,7 +127,7 @@
   .rule-list li:first-child { border-top: none; }
   .rule-list .ok { color: var(--coral); }
 
-  .tag-pill { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--ink-softer); color: var(--paper-faint); margin: 4px 6px 4px 0; }
+  .tag-pill { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--ink-softer); color: var(--paper-dim); margin: 4px 6px 4px 0; }
   .tag-pill.live { border-color: var(--brass); color: var(--coral); }
 
   @media (max-width: 800px) {
@@ -203,7 +203,7 @@
         <div class="swatch"><div class="fill" style="background:#E0A468"></div><div class="meta"><div class="name">Coral</div><div class="hex">--coral #E0A468</div></div></div>
         <div class="swatch"><div class="fill" style="background:#B88A54"></div><div class="meta"><div class="name">Brass</div><div class="hex">--brass #B88A54</div></div></div>
       </div>
-      <p style="margin-top:16px">Ink is the base background. Paper is primary text, used at full opacity for headings, 60% (<code>--paper-dim</code>) for body copy, 34% (<code>--paper-faint</code>) for labels and captions. Coral is the single accent used for links, CTAs, and emphasis. Brass is a muted secondary accent for borders, dots, and hover states.</p>
+      <p style="margin-top:16px">Ink is the base background. Paper is primary text, used at full opacity for headings, 60% (<code>--paper-dim</code>) for body copy, labels and captions, and 34% (<code>--paper-faint</code>) only for decoration that carries no text, because 34% fails the 4.5:1 contrast rule. Coral is the single accent used for links, CTAs, and emphasis. Brass is a muted secondary accent for borders, dots, and hover states.</p>
     </section>
 
     <section class="ds-section" id="type">
@@ -311,7 +311,7 @@
         </svg>
         <div>
           <div style="font-family:'Fraunces Display', serif; font-weight:600; font-size:18px;">PixxelNesst</div>
-          <div style="font-size:12px; color:var(--paper-faint); margin-top:2px;">Used in nav and footer, ~20&ndash;24px, next to the wordmark</div>
+          <div style="font-size:12px; color:var(--paper-dim); margin-top:2px;">Used in nav and footer, ~20&ndash;24px, next to the wordmark</div>
         </div>
       </div>
       <table class="spec">
