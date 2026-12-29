@@ -18,11 +18,12 @@
     --card-highlight: #F2DFC4;
     --ink: #1C1814;
     --ink-soft: #3A332C;
-    --muted: #8A8074;
+    --muted: #6F665B;
     --hairline: rgba(28, 24, 20, 0.10);
     --hairline-soft: rgba(28, 24, 20, 0.06);
     --accent: #E55A3C;
     --accent-soft: #F18F76;
+    --accent-deep: #C23E1C;
     --font-display: 'Geist', 'Inter', system-ui, sans-serif;
     --font-body: 'Inter', system-ui, sans-serif;
     --font-serif: 'Instrument Serif', Georgia, serif;
@@ -196,7 +197,7 @@
     font-family: var(--font-display); font-size: 13px;
     opacity: 0.75; font-weight: 500;
   }
-  .case h3 {
+  .case h2 {
     font-family: var(--font-display);
     font-size: clamp(24px, 2.2vw, 36px);
     font-weight: 500;
@@ -267,9 +268,9 @@
     transition: transform 0.3s var(--ease), background 0.3s, color 0.3s;
   }
   .btn:hover { transform: translateY(-2px); }
-  .btn-primary { background: var(--accent); color: #FFF7F0; }
+  .btn-primary { background: var(--accent-deep); color: #FFF7F0; }
   .btn-ghost { color: var(--bg); border: 1px solid rgba(244,238,227,0.25); }
-  .btn-ghost:hover { background: var(--accent); border-color: var(--accent); color: #FFF7F0; }
+  .btn-ghost:hover { background: var(--accent-deep); border-color: var(--accent-deep); color: #FFF7F0; }
 
   /* responsive */
   @media (max-width: 900px) {
@@ -299,6 +300,7 @@
   </div>
 </nav>
 
+<main>
 <header class="page-head">
   <div class="container">
     <div class="eyebrow">The archive</div>
@@ -341,6 +343,7 @@
     </div>
   </div>
 </section>
+</main>
 
 <script>
   const cases = [
@@ -417,7 +420,7 @@
       a.innerHTML = `
         <span class="tag">${c.tag}</span>
         <span class="year">${c.year}</span>
-        <h3>${c.client}</h3>
+        <h2>${c.client}</h2>
         <p class="case-desc">${c.desc}</p>
         <div class="metrics">
           ${c.metrics.map(([n, l]) => `<div class="metric"><span class="n">${n}</span><span class="l">${l}</span></div>`).join('')}
