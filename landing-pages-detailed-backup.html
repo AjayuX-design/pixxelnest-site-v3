@@ -13,7 +13,7 @@ Backup created:
 Use this file only as a restore point or design/content reference.
 Do not place it in public navigation, sitemap, homepage links, footer links, related-service links, or search results.
 -->
-<!doctype html><html><head><meta charset="UTF-8"><meta name="robots" content="noindex, nofollow" /><meta name="viewport" content="width=device-width,initial-scale=1" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" /></head><body>
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="robots" content="noindex, nofollow" /><meta name="viewport" content="width=device-width,initial-scale=1" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" /></head><body>
 <style>
 @font-face {
   font-family: 'Fraunces Display';
@@ -134,7 +134,7 @@ Do not place it in public navigation, sitemap, homepage links, footer links, rel
     --ink-softer: #2E2E40;
     --paper: #EDEAE0;
     --paper-dim: rgba(237, 234, 224, 0.6);
-    --paper-faint: rgba(237, 234, 224, 0.34);
+    --paper-faint: rgba(237, 234, 224, 0.56);
     --coral: #E0A468;
     --coral-glow: rgba(224, 164, 104, 0.55);
     --brass: #B88A54;
@@ -403,7 +403,7 @@ Do not place it in public navigation, sitemap, homepage links, footer links, rel
   .single-price { max-width: 420px; margin: 0 auto; text-align: left; }
 
   .more-services { max-width: 1320px; margin: 0 auto; padding: 0 clamp(28px, 4vw, 48px) clamp(56px, 7vw, 96px); }
-  .more-services .label { font-family: 'Inter', sans-serif; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--paper-faint); margin-bottom: 16px; }
+  .more-services .label { font-family: 'Inter', sans-serif; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--paper-dim); margin-bottom: 16px; }
   .more-services .pill-row { display: flex; flex-wrap: wrap; gap: var(--space-2); }
   .more-services .pill {
     display: inline-flex; align-items: center; gap: 8px;
@@ -447,6 +447,7 @@ Do not place it in public navigation, sitemap, homepage links, footer links, rel
     <a href="#faq">FAQ</a>
   </nav>
 
+<main>
 <section class="svc-hero" id="hero-reveal">
   <div class="svc-hero-grid">
     <div class="reveal d1">
@@ -474,7 +475,7 @@ Do not place it in public navigation, sitemap, homepage links, footer links, rel
   .hero-seo { font-size: 13px; color: var(--paper-faint); max-width: 60ch; margin: 24px 0 0; line-height: 1.6; padding-top: 16px; border-top: 1px solid var(--ink-softer); }
 
   .section-lede { font-size: 15px; color: var(--paper-dim); max-width: 62ch; line-height: 1.6; margin: var(--space-4) 0 0; }
-  .section-note { font-size: 13px; color: var(--paper-faint); max-width: 62ch; line-height: 1.6; margin-top: 20px; }
+  .section-note { font-size: 13px; color: var(--paper-dim); max-width: 62ch; line-height: 1.6; margin-top: 20px; }
 
   .check-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 32px; }
   .check-list li { font-size: 14px; color: var(--paper-dim); line-height: 1.55; padding-left: var(--space-4); position: relative; }
@@ -809,11 +810,11 @@ Do not place it in public navigation, sitemap, homepage links, footer links, rel
   .email-btn:hover { background: var(--coral); border-color: var(--coral); color: var(--ink); }
 
   .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 40px; margin-top: 100px; padding-top: 32px; border-top: 1px solid var(--ink-softer); }
-  .footer-grid .brand-blurb { font-size: 13px; color: var(--paper-faint); max-width: 32ch; line-height: 1.5; margin-top: 12px; }
-  .footer-grid .col-label { font-family: 'Inter', sans-serif; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--paper-faint); margin-bottom: var(--space-4); }
+  .footer-grid .brand-blurb { font-size: 13px; color: var(--paper-dim); max-width: 32ch; line-height: 1.5; margin-top: 12px; }
+  .footer-grid .col-label { font-family: 'Inter', sans-serif; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--paper-dim); margin-bottom: var(--space-4); }
   .footer-grid a, .footer-grid .line { display: block; font-size: 14px; padding: var(--space-1) 0; color: var(--paper-dim); text-decoration: none; }
   .footer-grid a:hover { color: var(--coral); }
-  .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--ink-softer); font-size: 12px; color: var(--paper-faint); }
+  .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--ink-softer); font-size: 12px; color: var(--paper-dim); }
 
   @media (max-width: 900px) {
     .services-grid, .services-grid-2, .pricing-grid { grid-template-columns: 1fr; }
@@ -1206,6 +1207,7 @@ Do not place it in public navigation, sitemap, homepage links, footer links, rel
     <span>Made slowly, on purpose.</span>
   </div>
 </section>
+</main>
 <script>
   (function () {
     var io = new IntersectionObserver(function (entries) {

@@ -13,8 +13,8 @@
 
 <style>
 :root {
-  --bg: #F4EEE3; --ink: #1C1814; --ink-soft: #3A332C; --muted: #8A8074;
-  --hairline: rgba(28,24,20,0.10); --accent: #E55A3C;
+  --bg: #F4EEE3; --ink: #1C1814; --ink-soft: #3A332C; --muted: #6F665B;
+  --hairline: rgba(28,24,20,0.10); --accent: #E55A3C; --accent-deep: #C23E1C;
   --font-display: 'Geist','Inter',system-ui,sans-serif;
   --font-body: 'Inter',system-ui,sans-serif;
   --font-serif: 'Instrument Serif',Georgia,serif;
@@ -27,6 +27,7 @@ body{
   text-align:center;padding:24px;
 }
 a{color:inherit;text-decoration:none}
+main{display:flex;flex-direction:column;align-items:center}
 .mark{display:flex;gap:6px;margin-bottom:40px}
 .mark span{width:14px;height:14px;border-radius:3px}
 .mark span:nth-child(1){background:var(--ink)}
@@ -44,11 +45,12 @@ p{font-size:17px;color:var(--ink-soft);max-width:44ch;margin-bottom:40px;line-he
   font-size:14px;font-weight:500;transition:transform 0.3s var(--ease);
 }
 .btn:hover{transform:translateY(-2px)}
-.btn-primary{background:var(--accent);color:#FFF7F0}
+.btn-primary{background:var(--accent-deep);color:#FFF7F0}
 .btn-ghost{border:1px solid var(--hairline)}
 </style>
 </head>
 <body>
+<main>
   <div class="mark" aria-hidden="true"><span></span><span></span></div>
   <div class="eyebrow">404</div>
   <h1>That page <span class="italic">wandered off.</span></h1>
@@ -58,5 +60,6 @@ p{font-size:17px;color:var(--ink-soft);max-width:44ch;margin-bottom:40px;line-he
     <a href="/work.html" class="btn btn-ghost">See our work</a>
     <a href="/book.html" class="btn btn-ghost">Book a call</a>
   </div>
+</main>
 </body>
 </html>

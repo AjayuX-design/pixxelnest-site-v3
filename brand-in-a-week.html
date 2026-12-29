@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" /></head><body>
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" /></head><body>
 <style>
 @font-face {
   font-family: 'Fraunces Display';
@@ -39,7 +39,7 @@
     --ink-softer: #2E2E40;
     --paper: #EDEAE0;
     --paper-dim: rgba(237, 234, 224, 0.6);
-    --paper-faint: rgba(237, 234, 224, 0.34);
+    --paper-faint: rgba(237, 234, 224, 0.56);
     --coral: #E0A468;
     --coral-glow: rgba(224, 164, 104, 0.55);
     --brass: #B88A54;
@@ -282,7 +282,7 @@
   .svc-hero .proof-line strong { color: var(--coral); font-weight: 600; }
   .svc-hero-media { position: relative; border-radius: 20px; overflow: hidden; aspect-ratio: 4 / 3; border: 1px solid var(--ink-softer); }
   .svc-hero-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .back-link { display: inline-flex; align-items: center; gap: 6px; font-family: 'Inter', sans-serif; font-size: 12px; color: var(--paper-faint); text-decoration: none; margin-bottom: 18px; transition: color 0.3s var(--ease-out); }
+  .back-link { display: inline-flex; align-items: center; gap: 6px; font-family: 'Inter', sans-serif; font-size: 12px; color: var(--paper-dim); text-decoration: underline; text-underline-offset: 3px; margin-bottom: 18px; transition: color 0.3s var(--ease-out); }
   .back-link:hover { color: var(--coral); }
   @media (max-width: 900px) { .svc-hero-grid { grid-template-columns: 1fr; } .svc-hero-media { order: -1; } }
 
@@ -298,14 +298,14 @@
     border: 1px solid var(--ink-softer); color: var(--coral);
     display: flex; align-items: center; justify-content: center; margin-bottom: 18px;
   }
-  .feature-card h4 { font-family: 'Fraunces Display', serif; font-weight: 600; font-size: 20px; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .feature-card h3 { font-family: 'Fraunces Display', serif; font-weight: 600; font-size: 20px; margin: 0 0 8px; letter-spacing: -0.01em; }
   .feature-card p { font-size: 14px; color: var(--paper-dim); margin: 0; line-height: 1.55; }
   @media (max-width: 720px) { .feature-grid { grid-template-columns: 1fr; } }
 
   .single-price { max-width: 420px; margin: 0 auto; text-align: left; }
 
   .more-services { max-width: 1320px; margin: 0 auto; padding: 0 clamp(28px, 4vw, 48px) clamp(56px, 7vw, 96px); }
-  .more-services .label { font-family: 'Inter', sans-serif; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--paper-faint); margin-bottom: 16px; }
+  .more-services .label { font-family: 'Inter', sans-serif; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--paper-dim); margin-bottom: 16px; }
   .more-services .pill-row { display: flex; flex-wrap: wrap; gap: 10px; }
   .more-services .pill {
     display: inline-flex; align-items: center; gap: 8px;
@@ -345,6 +345,7 @@
     <a href="#faq-reveal">FAQ</a>
   </nav>
 
+<main>
 <section class="svc-hero" id="hero-reveal">
   <div class="svc-hero-grid">
     <div class="reveal d1">
@@ -572,7 +573,7 @@
     font-size: 20px; color: var(--brass); padding-top: 2px; transition: color 0.3s var(--ease-out);
   }
   .belief-row:hover .n { color: var(--coral); }
-  .belief-row h4 { font-family: 'Fraunces Display', serif; font-weight: 600; font-size: 21px; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .belief-row h3 { font-family: 'Fraunces Display', serif; font-weight: 600; font-size: 21px; margin: 0 0 6px; letter-spacing: -0.01em; }
   .belief-row p { font-size: 14px; color: var(--paper-dim); margin: 0; line-height: 1.55; }
   .stat-grid {
     display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--ink-softer);
@@ -596,7 +597,7 @@
     border: 1px solid var(--ink-softer); color: var(--coral);
     display: flex; align-items: center; justify-content: center; margin-bottom: 18px;
   }
-  .process-cell h4 { font-family: 'Fraunces Display', serif; font-weight: 600; font-size: 24px; margin: 0 0 10px; letter-spacing: -0.015em; }
+  .process-cell h3 { font-family: 'Fraunces Display', serif; font-weight: 600; font-size: 24px; margin: 0 0 10px; letter-spacing: -0.015em; }
   .process-cell p { font-size: 14px; color: var(--paper-dim); line-height: 1.55; margin: 0; }
 
   /* TESTIMONIALS (case + quote merged) */
@@ -669,11 +670,11 @@
   .email-btn:hover { background: var(--coral); border-color: var(--coral); color: var(--ink); }
 
   .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 40px; margin-top: 100px; padding-top: 32px; border-top: 1px solid var(--ink-softer); }
-  .footer-grid .brand-blurb { font-size: 13px; color: var(--paper-faint); max-width: 32ch; line-height: 1.5; margin-top: 12px; }
-  .footer-grid .col-label { font-family: 'Inter', sans-serif; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--paper-faint); margin-bottom: 14px; }
+  .footer-grid .brand-blurb { font-size: 13px; color: var(--paper-dim); max-width: 32ch; line-height: 1.5; margin-top: 12px; }
+  .footer-grid .col-label { font-family: 'Inter', sans-serif; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--paper-dim); margin-bottom: 14px; }
   .footer-grid a, .footer-grid .line { display: block; font-size: 14px; padding: 5px 0; color: var(--paper-dim); text-decoration: none; }
   .footer-grid a:hover { color: var(--coral); }
-  .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--ink-softer); font-size: 12px; color: var(--paper-faint); }
+  .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--ink-softer); font-size: 12px; color: var(--paper-dim); }
 
   @media (max-width: 900px) {
     .services-grid, .pricing-grid { grid-template-columns: 1fr; }
@@ -724,22 +725,22 @@
   <div class="feature-grid">
     <div class="feature-card reveal d1">
       <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 12l9-5M12 12v10M12 12L3 7"/></svg></div>
-      <h4>Logo &amp; mark.</h4>
+      <h3>Logo &amp; mark.</h3>
       <p>A custom mark built to work everywhere, big or small.</p>
     </div>
     <div class="feature-card reveal d2">
       <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M8 12h8M8 16h5"/></svg></div>
-      <h4>Brand guide.</h4>
+      <h3>Brand guide.</h3>
       <p>Colors, type, and rules so your brand stays consistent.</p>
     </div>
     <div class="feature-card reveal d3">
       <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg></div>
-      <h4>Social templates.</h4>
+      <h3>Social templates.</h3>
       <p>Ready-to-post templates in your new look, from day one.</p>
     </div>
     <div class="feature-card reveal d4">
       <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20"/></svg></div>
-      <h4>Business essentials.</h4>
+      <h3>Business essentials.</h3>
       <p>Business card and letterhead, ready to print.</p>
     </div>
   </div>
@@ -755,22 +756,22 @@
   <div class="process-grid">
     <div class="process-cell reveal d1">
       <div class="process-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a2 2 0 0 1 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2a2 2 0 0 1-2 2A16 16 0 0 1 3 5z"/></svg></div>
-      <h4>Brief</h4>
+      <h3>Brief</h3>
       <p>A call to learn your business and your taste.</p>
     </div>
     <div class="process-cell reveal d2">
       <div class="process-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg></div>
-      <h4>Explore</h4>
+      <h3>Explore</h3>
       <p>We show you 2 to 3 directions to react to.</p>
     </div>
     <div class="process-cell reveal d3">
       <div class="process-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/></svg></div>
-      <h4>Refine</h4>
+      <h3>Refine</h3>
       <p>We build out your favorite, with one round of changes.</p>
     </div>
     <div class="process-cell reveal d4">
       <div class="process-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></div>
-      <h4>Deliver</h4>
+      <h3>Deliver</h3>
       <p>Every file, every format, ready to use.</p>
     </div>
   </div>
@@ -864,6 +865,7 @@
     <span>Made slowly, on purpose.</span>
   </div>
 </section>
+</main>
 <script>
   (function () {
     var io = new IntersectionObserver(function (entries) {
